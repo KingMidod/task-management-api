@@ -1,0 +1,5 @@
+{
+  "httpMethod": "POST",
+  "pathParameters": null,
+  "body": "{\"title\":\"Set up E Corp onboarding\",\"description\":\"Complete HR forms\",\"status\":\"pending\"}"
+}
